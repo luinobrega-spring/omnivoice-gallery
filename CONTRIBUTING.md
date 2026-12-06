@@ -68,7 +68,7 @@ Add an object to the `items` array in `manifest.json`:
   "use_case": "narration",
   "facets": { "gender": "male", "age": "young adult", "lang": "English" },
   "audio": {
-    "url": "https://github.com/debpalash/omnivoice-gallery/releases/download/voices-v1/my-recorded-voice.wav",
+    "url": "https://github.com/luinobrega-spring/omnivoice-gallery/releases/download/voices-v1/my-recorded-voice.wav",
     "ref_text": "The exact words spoken in the clip.",
     "duration": 6.0,
     "sha256": "<sha256 of the wav>"
@@ -126,7 +126,7 @@ python scripts/add_voice.py clip.mp3 --id community_pt_br_name --name "Name" \
   --author their-handle --license CC-BY-4.0 \
   --submission https://github.com/debpalash/omnivoice-gallery/issues/N \
   --ref-text "The exact words in the clip."
-gh release upload voices-v1 build/community_pt_br_name.wav --repo debpalash/omnivoice-gallery
+gh release upload voices-v1 build/community_pt_br_name.wav --repo luinobrega-spring/omnivoice-gallery
 python scripts/verify_voice_audio.py
 ```
 

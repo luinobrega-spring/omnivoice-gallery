@@ -14,11 +14,11 @@ VoiceStudio fetches `manifest.json` at runtime over the **jsDelivr CDN**
 (no rate limits, global cache, works offline once cached):
 
 ```
-https://cdn.jsdelivr.net/gh/debpalash/omnivoice-gallery@main/manifest.json
+https://cdn.jsdelivr.net/gh/luinobrega-spring/omnivoice-gallery@main/manifest.json
 ```
 
 Recorded-voice audio is attached to **GitHub Releases** (CDN-backed, e.g.
-[`voices-v1`](https://github.com/debpalash/omnivoice-gallery/releases/tag/voices-v1))
+[`voices-v1`](https://github.com/luinobrega-spring/omnivoice-gallery/releases/tag/voices-v1))
 and referenced by URL + SHA-256 from the manifest. Every merge to `main` purges
 the jsDelivr cache, so new content reaches the app within minutes. The app caches everything locally and
 keeps working offline; its built-in generated archetypes need no network at

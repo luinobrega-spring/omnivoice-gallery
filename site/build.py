@@ -17,7 +17,7 @@ from html import escape
 from pathlib import Path
 
 _ROOT = Path(__file__).resolve().parents[1]
-_REPO = "https://github.com/debpalash/omnivoice-gallery"
+_REPO = "https://github.com/luinobrega-spring/omnivoice-gallery"
 _APP = "https://github.com/debpalash/VoiceStudio"
 _HANDLE_OK = set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-")
 
